@@ -21,6 +21,15 @@ We also had problems with the in-between plane and the staircase (that connects 
 
 <br>
 
+## Future developments:
+
+Animation on UI elements
+
+Icons for special items
+
+
+<br>
+
 ## Free Assets used for the environment:
 
 -2D maze generator
