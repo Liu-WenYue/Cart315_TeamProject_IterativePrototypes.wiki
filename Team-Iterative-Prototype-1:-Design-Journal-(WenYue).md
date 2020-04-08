@@ -8,13 +8,16 @@ In this game, the players have to escape from the harmful AI monsters and find t
 
 ## Changes made since the last prototype:
 
+I mainly worked on the environment and user interface.
 
 
 <br>
 
 ## Problems encountered:
 
+We encountered some problems with GitHub. We had conflicts even we were not working on the same scene, and we lost everything in the main game scene. So we decided to download the commit that has the most stuff possible, and we made a new repository. After this problem, Tiffany and I decided to plan our time to work on the project on different days. 
 
+We also had problems with the in-between plane and the staircase (that connects the two maze). I made 9 versions of the model to meet the requirements of the navmesh and had to change the staircase to a slope.
 
 <br>
 
@@ -25,20 +28,14 @@ In this game, the players have to escape from the harmful AI monsters and find t
 http://www.mazegenerator.net
 
 
-
-
 -Minimap
 
 https://www.youtube.com/watch?v=a6GquxRUHD0
 
 
-
-
 -TextMesh Pro by Unity Technologies
 
 https://assetstore.unity.com/packages/essentials/beta-projects/textmesh-pro-84126
-
-
 
 
 -Generic Low Poly Pack by Mella Via
@@ -47,11 +44,9 @@ https://assetstore.unity.com/packages/3d/environments/generic-low-poly-pack-1410
 
 
 
-
 -FREE Skybox Extended Shader by BOXOPHOBIC
 
 https://assetstore.unity.com/packages/vfx/shaders/free-skybox-extended-shader-107400
-
 
 
 
