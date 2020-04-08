@@ -1,17 +1,22 @@
 ## Game Description:
 
-We decided to choose our last prototype and to work further on 
-In this last prototype, we did an inwards escape maze game. The player has to escape from the monsters that hurt their health points and look for the treasure which is placed in the center of the maze. There are interactive crates placed around the maze, and each crate contains different special items. For this prototype, we have one contains a monster and one contains daikon that slows the enemy down. We are thinking further develop this game by adding multiple mazes and having more variations of the special items in the crates.
+We decided to choose our last prototype (escape maze) to push it further.
 
+In this game, the players have to escape from the harmful AI monsters and find the treasure. There are mysterious crates located around the maze, it contains special items and AI monsters. 
 
-
+<br>
 
 ## Changes made since the last prototype:
 
-### WenYue:
+
+
+<br>
+
+## Problems encountered:
 
 
 
+<br>
 
 ## Free Assets used for the environment:
 
@@ -54,18 +59,17 @@ https://assetstore.unity.com/packages/vfx/shaders/free-skybox-extended-shader-10
 
 https://www.youtube.com/watch?v=9W0xLonwbLo
 
-
-
+<br>
 
 ## Design questions:
 
 **1. What makes a successful game user interface?**
 
+**2. Does the amount of information on the game screen affect the player's game experience?**
 
+**3. How should we balance between the complexity and the interestingness of the game?**
 
-
-
-
+<br>
 
 ## Survey questions for playtesters:
 
@@ -75,11 +79,11 @@ https://www.youtube.com/watch?v=9W0xLonwbLo
 
 3. Do you think there is too much information on the screen (when the game starts)?
 
-4. Were you able to reach level 2 of the game? How do you feel about the complexity of the maze?
+4. How do you find the maze and the environment? Were you able to reach level 2 of the game? How do you feel about the complexity of the maze?
 
+5. Did you encounter any problem while playing the game?
 
-
-
+<br>
 
 ## Notes from playtesting:
 
