@@ -1,3 +1,3 @@
-Welcome to the Cart315_TeamProject_Iterative1!
+Welcome to the Cart315_TeamProject_IterativePrototypes' WIKI!
 
-Here is the iterative prototype 1 of team TWWWT (Tiffany and WenYue)!
+Here is the iterative prototypes of team TWWT (Tiffany and WenYue)!
