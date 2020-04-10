@@ -122,6 +122,8 @@ https://www.youtube.com/watch?v=9W0xLonwbLo
 
 -Most playtesters mentioned that the controls for special abilities did not work, and one playtester mentioned that the pick up was not very responsive as the player have to move around / reposition the FPS controller to pick up the special items.
 
+-Most playtesters did not find any special items, and they were not sure how to use the items. One playtester said that he/she was able to find both potion and daikon, however, there was no chance for him/her to use special items as he/she powered through the maze.
+
 <br>
 
 **Minimap:**
@@ -142,9 +144,35 @@ https://www.youtube.com/watch?v=9W0xLonwbLo
 
 **Maze:**
 
--
+-All playtesters think the maze was complex enough, and the darkness in the maze really made them feel lost. Moreover, some playtesters also mentioned that they felt like the player is a mouse in a giant maze.
+
+-All playtesters liked the overall art style and the atmosphere of the game.
+
+<br>
+
+**AI Monsters:**
+
+-All playtesters preferred to have more AI monsters with different behaviors.
+
+<br>
+
+**Player Speed and Camera Movement:**
+
+-Most playtesters find the player speed and camera movement fine and mentioned that the current setting matches the characteristics of the player and game background. 
+
+-One playtester mentioned that the player is too slow and he/she had to use sprint to achieve a faster speed all the time.
+
+<br>
+
+**Sound effects:**
+
+-Most playtesters did not encounter any audio feedback except for the FPS controller integrated sounds. 
+
+-Some of them suggested having a sound effect when the AI monster is approaching, the player is being attacked, when the health bar turned red, and background music.
 
 <br>
 
 ## Reflection on the result of playtesting:
+
+By asking detailed questions that focuses on each different aspect, we had a more in-depth understanding of the shortcomings in our game. We will be working on the prototype based on all the feedback and suggestions received.
 
