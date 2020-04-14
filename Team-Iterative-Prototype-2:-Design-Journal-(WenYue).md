@@ -30,6 +30,8 @@ In this game, the players have to escape from the harmful AI monsters and find t
 
 -Refined the main game screen layout
 
+-Refined the game over_win screen background
+
 <br>
 <br>
 
