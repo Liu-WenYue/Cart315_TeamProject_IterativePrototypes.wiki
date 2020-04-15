@@ -42,8 +42,6 @@ Does the player feel more secure and resourceful with the increase in crate numb
 
 ## List of questions for playtesters
 
-* Would you like to be a wrong input sound feedback? (For example, for when you cannot pick up more than 1 type of special item?) (T) 
-
 * How is the balance between the background music's volume to that of the sound effects? (T)
 
 * Is there any additional sound feedback you'd like to have? (T)
