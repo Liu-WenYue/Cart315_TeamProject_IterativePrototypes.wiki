@@ -12,6 +12,8 @@ In this game, the players have to escape from the harmful AI monsters and find t
 
 **Minimap**
 
+-Added lights on crates so the players know where are the special crates located.
+
 -Displayed zoomed-in maze map on the minimap
 
 (Problem encountered: Level 1 and level 2 maze are not on the same level, the minimap displayed on level 2 is more zoomed in and part of the level 1 maze was covered by the in-between plane. I moved the in-between plane and the level 2 maze further from level 1 maze, and I was also thinking of creating another minimap camera for level 2. However, I thought the current camera made the level 2 harder to solve as the player see less of their surroundings, so I decided to leave as it is.
