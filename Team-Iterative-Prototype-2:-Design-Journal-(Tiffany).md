@@ -21,5 +21,6 @@ Recall the initial combinations of our individual prototypes:
 We implemented adjustments on different components of our game based off of our feedback:
 
 * Wenyue: 
-* * Adjustments to the mini-map
-She included an animation to better explain 
+ * Adjustments to the mini-map, making it more zoomed in as well as enabling the layout of the maze. 
+ * Added UI icons on the side with different state (not found, active, used), with respective letters to indicate which button to press in order to use the respective items. 
+ * She included an animation to better explain 
