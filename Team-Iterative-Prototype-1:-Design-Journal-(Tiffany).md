@@ -7,7 +7,6 @@ Welcome to the Cart315-Prototype1 Round 2 (team) wiki!
 ## Thought process on how the previous playtest for team prototype 3 impacted this first iterative.
 
 From prototype 3, Wenyue and I merged the following components into it:
-
 ### From each of our individual prototypes
 
 * From my individual prototype: AI enemy character that is looking for a destination. However, instead of looking for the win, it chases the player. 
@@ -24,7 +23,6 @@ From prototype 3, Wenyue and I merged the following components into it:
 My design question this week is regarding the added changes to the player, the AI enemy, the assets and audio feedback.
 
 Does the player feel more resourceful now that we have added more feedback and resources for them? How does this affect the stress and tension they feel?
-
 
 ## List of questions for playtesters
 
