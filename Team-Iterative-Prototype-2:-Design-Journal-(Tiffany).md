@@ -18,3 +18,8 @@ Recall the initial combinations of our individual prototypes:
 
 ### From iterative 1 
 
+We implemented adjustments on different components of our game based off of our feedback:
+
+* Wenyue: 
+* * Adjustments to the mini-map
+She included an animation to better explain 
