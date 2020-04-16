@@ -106,12 +106,86 @@ https://www.youtube.com/watch?v=9W0xLonwbLo
 
 3. How do you find the minimap?
 
+4. How do you find the icons menu? Were they clear?
+
 <br>
 
 ## Notes from playtesting:
 
+**Bugs encountered by playtesters:**
+
+-One playtester said that the bunny would not go after the daikon.
+
+-One playtester said mentioned that there is a gap in-between the level 1 maze and the in-between plane.
+
+-One playtester mentioned that there is once the rabbit passed by daikon without doing anything.
+
+<br>
+
+**Instruction Animation (at Start Game):**
+
+-Most of the playtester mentioned that the animation is too fast, and they missed some of the info. 
+
+-Some playtesters suggested that we can include a next button on the video player, and give players the choice to close the instruction page at any preferred time. 
+
+-One playtester also suggested that we may start the animation after clicking on the game start button.
+
+<br>
+
+**Minimap:**
+
+-All playtesters find the minimap very clear and helpful this time.
+
+-One playtester mentioned that he/she disliked the maze map to be in 3d, it may give the enemies a chance to hide in the shadows of the walls on the map.
+
+<br>
+
+**Music:**
+
+-Most playtesters find the background music and the sound effects are in good balance. 
+
+-Some of them mentioned that the low health sound and the pickup sound is a little bit too loud.
+
+-One playtester mentioned that the player was not able to jump, but there is a sound effect of jumping. (The jumping is subtle, and it allows the players to climb up the slope.)
+
+<br>
+
+**Special Items and UI icons:**
+
+-Most of the playtesters had no problems with the shield and potion, but there were some bugs with the daikon.
+
+-The UI icons were helpful when players are not sure what they just picked up.
+
+<br>
+
+**Additional Feedback:**
+
+-The player speed is a bit slow and the player has to press w for a long time when there is a long hallway. One playtester suggested that we may include an auto walk button in the game.
+
+-One playtester said that the textures on the floor look a bit out of place, as it is the only mesh that has texture on it. And one playtester also mentioned that it would help to keep things fresh by also adding a different texture on the walls.
 
 <br>
 
 ## Reflection on the result of playtesting:
 
+We will be making our final adjustments this week. We will only be fixing the minor issues in the game since there is not much time left and we will not have any more feedback.
+
+In this final adjustment, I will still be focusing on the UI components:
+
+**Starting Instruction Animation:**
+
+-I will be slow down the animation and leave more time at the end of the animation.
+
+-I will be trying to add the "Next button" for the video player.
+
+-I had problems of showing the video player in the browser with the WebGL build, the video player component displayed a black screen while the other elements were fine. However, the PC build displayed the video without any problem. After discussing this issue with the professor, he suggested that the URL video source may solve the issue, but it requires us to upload the video animation to a server directly. We will be doing some tests for this part, and if it is not working, we will be submitting the PC builds for our final submission.
+
+<br>
+
+**Minimap:**
+
+-I will change the maze in the minimap from 3d to 2d.
+
+<br>
+
+And for Tiffany, she will be debugging the daikon and changing the volume of the sound effects.
