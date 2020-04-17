@@ -54,5 +54,12 @@ Does the player feel more secure and resourceful with the increase in crate numb
 
 ## Notes from playtesting
 
+* For most playtesters, the balance between the background music's volume to that of the sound effects was pretty good. There was a feedback regarding lowering the "low health" sound effect as well as that of the "pick up" sound. 
+
+* Most playtesters did not find the need for additional sound feedback. However, one playtester did suggest to change the growling sound of the bunnies to fit the overall musical thematic better. Another playtester felt that the jump sound was confusing as the player does not actually jump (due to its navmesh component on it). Perhaps we can change the jump mechanism to one titled crawl. 
+
+* All playtesters found items this time (in contrast to last playtests). The UI's information versus the objects abilities were indicative enough to show the players how to use them. The shield was a common favourite as it rewarded the player when used, whereas the daikon was the item that felt the least impactful. Each item serves to adjust the balance of the game. Playtesters did feel like it was a waste when they could not pick up more than one specific item at a time (but that was our intention). 
+
+### Additional feedback
 
 ## Reflection on result of playtest
