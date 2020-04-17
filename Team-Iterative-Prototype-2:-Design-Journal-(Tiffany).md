@@ -61,5 +61,11 @@ Does the player feel more secure and resourceful with the increase in crate numb
 * All playtesters found items this time (in contrast to last playtests). The UI's information versus the objects abilities were indicative enough to show the players how to use them. The shield was a common favourite as it rewarded the player when used, whereas the daikon was the item that felt the least impactful. Each item serves to adjust the balance of the game. Playtesters did feel like it was a waste when they could not pick up more than one specific item at a time (but that was our intention). 
 
 ### Additional feedback
+* For the most part, it seems that with this second iteration, we were able to fix many issues from previous playtests. We are very grateful for the positive feedback we have received.
 
 ## Reflection on result of playtest
+After another weekly discussion with my teammate, we plan on delivering a final version with the final following changes:
+
+* Tiffany: Adjustment tweaking of the volumes of the pickup sound effect as well as the low health warning sound effects. Adjust the daikon so that it is more noticeable, perhaps tweak its collider so that it actually stops the AI in its track properly. Adding an additional "frozen/eating daikon" sound feedback will be considered. 
+
+* Wenyue: Adjustments to the minimap, animation speed, create a next button in order for returning players to skip the animation
