@@ -176,7 +176,7 @@ In this final adjustment, I will still be focusing on the UI components:
 
 -I will be slow down the animation and leave more time at the end of the animation.
 
--I will be trying to add the "Next button" for the video player.
+-I will be trying to add the "Next button" / "Close button" for the video player.
 
 -I had problems of showing the video player in the browser with the WebGL build, the video player component displayed a black screen while the other elements were fine. However, the PC build displayed the video without any problem. After discussing this issue with the professor, he suggested that the URL video source may solve the issue, but it requires us to upload the video animation to a server directly. We will be doing some tests for this part, and if it is not working, we will be submitting the PC builds for our final submission.
 
@@ -188,4 +188,14 @@ In this final adjustment, I will still be focusing on the UI components:
 
 <br>
 
+**Texture:**
+
+-I will also be tuning down the floor texture to make it blend better with the rest of the environment.
+
+<br>
+<br>
+<br>
+
 And for Tiffany, she will be debugging the daikon and changing the volume of the sound effects.
+
+<br>
